@@ -14,3 +14,10 @@ https://steve19860004.github.io/timeline-macrodroid-guide/stockradar.html
 ⚠️ 本 App 僅整理公開資訊，技術指標與 AI 判斷可能出錯，所有評估僅供參考，不構成投資建議。
 
 此 repo 只放發佈版 APK，不含原始碼。
+
+## ☕ 支持開發・回報問題
+
+本工具永久免費、不鎖功能，大部分改進來自網友回報。
+
+- 覺得好用：[請開發者喝杯咖啡](https://steve19860004.github.io/timeline-macrodroid-guide/support.html?app=stockradar)
+- 遇到問題或想要新功能：[回報 bug／提建議](https://github.com/steve19860004/stock-radar-app/issues/new/choose)（請附上機型、系統版本與操作步驟）
